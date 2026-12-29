@@ -43,9 +43,9 @@
       const subject = encodeURIComponent(`[PolarHen ${topic}] Inquiry from ${name}`);
       const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
       formStatus.textContent =
-        'Prepared your email draft for support@polarhen.com. Thank you for contacting PolarHen!';
+        'Prepared your email draft for wearefromhyd@gmail.com. Thank you for contacting PolarHen!';
       formStatus.classList.remove('hidden');
-      window.location.href = `mailto:support@polarhen.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:wearefromhyd@gmail.com?subject=${subject}&body=${body}`;
     });
   }
 
@@ -53,11 +53,11 @@
   const copyBtn = document.getElementById('copy-email-btn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.getAttribute('data-email') || 'support@polarhen.com';
+      const email = copyBtn.getAttribute('data-email') || 'wearefromhyd@gmail.com';
       try {
         await navigator.clipboard.writeText(email);
         const orig = copyBtn.textContent;
-        copyBtn.textContent = 'Copied support@polarhen.com';
+        copyBtn.textContent = 'Copied wearefromhyd@gmail.com';
         setTimeout(() => {
           copyBtn.textContent = orig;
         }, 2000);
