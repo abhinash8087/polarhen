@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PolarHen — Modern Mobile &amp; Software Engineering Studio</title>
+  <meta name="description" content="PolarHen (polarhen.com) is an independent IT company and mobile software studio building fast, privacy-focused consumer apps and games like QuizVerse." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">PH</span>
+        <span>PolarHen</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        Menu
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="#services">Capabilities</a>
+        <a href="#products">Apps &amp; Products</a>
+        <a href="#architecture">Engineering</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">PolarHen • IT &amp; Mobile Product Studio</span>
+          <h1>
+            We engineer <span class="gradient-text">fast, reliable</span> mobile apps &amp; digital products.
+          </h1>
+          <p class="lead">
+            PolarHen builds modern consumer mobile software, interactive games, and developer tools designed for reliability, speed, and privacy—starting with our flagship trivia platform <strong>QuizVerse</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Explore Our Apps</a>
+            <a class="btn btn-ghost-light" href="#contact">Partner With Us</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Studio architecture snapshot">
+          <div class="panel-label">Engineering Stack</div>
+          <div class="stack-list">
+            <div class="stack-row">
+              <span>Mobile Core</span>
+              <strong>Flutter • Dart • Kotlin</strong>
+            </div>
+            <div class="stack-row">
+              <span>Data &amp; Persistence</span>
+              <strong>SQLite • Drift Migrations</strong>
+            </div>
+            <div class="stack-row">
+              <span>Commerce &amp; Ads</span>
+              <strong>Google Play Billing • AdMob UMP</strong>
+            </div>
+            <div class="stack-row">
+              <span>Flagship Release</span>
+              <strong>QuizVerse (Google Play)</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Core IT &amp; Product Capabilities</h2>
+            <p>End-to-end engineering from clean architecture and local-first storage to store release operations.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-badge">01</div>
+            <h3>Cross-Platform Mobile Apps</h3>
+            <p>Production Flutter and native Android engineering with modular feature architecture, BLoC state management, and responsive UI.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">02</div>
+            <h3>Data &amp; Persistence Systems</h3>
+            <p>Normalized SQLite schemas, versioned zero-loss database migrations, and atomic transaction safety for dependable client performance.</p>
+          </article>
+          <article class="card">
+            <div class="icon-badge">03</div>
+            <h3>Play Store &amp; Monetization</h3>
+            <p>Compliant AdMob + UMP consent workflows, Google Play Billing subscriptions, consumable packs, and automated QA suites.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Our Product Portfolio</h2>
+            <p>Applications published and incubated under <strong>polarhen.com</strong>.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter products">
+            <button class="tab-btn active" type="button" data-filter="all">All Apps</button>
+            <button class="tab-btn" type="button" data-filter="games">Games</button>
+            <button class="tab-btn" type="button" data-filter="utilities">Utilities</button>
+            <button class="tab-btn" type="button" data-filter="upcoming">In Development</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card app-card" data-category="games">
+            <div>
+              <div class="app-card-top">
+                <h3>QuizVerse</h3>
+                <span class="status-tag status-live">Live on Play</span>
+              </div>
+              <p>
+                Single-player trivia game featuring 4,700+ curated questions across 10 categories, Classic / Time Challenge / Survival modes, virtual coin economy, and Pro ad-removal via Google Play.
+              </p>
+              <div class="app-meta">
+                <span class="meta-chip">Android</span>
+                <span class="meta-chip">Trivia Game</span>
+                <span class="meta-chip">com.polarhen.quizverse</span>
+              </div>
+            </div>
+            <div class="app-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.polarhen.quizverse" target="_blank" rel="noopener noreferrer">Google Play</a>
+              <a href="quizverse/privacy/index.html">Privacy Policy</a>
+              <a href="quizverse/terms/index.html">Terms</a>
+            </div>
+          </article>
+
+          <article class="card app-card" data-category="utilities">
+            <div>
+              <div class="app-card-top">
+                <h3>PolarHen Productivity Suite</h3>
+                <span class="status-tag status-soon">Coming Soon</span>
+              </div>
+              <p>
+                Lightweight utility apps focused on daily habit tracking, quick notes, and focus timers with privacy-first local persistence and zero mandatory accounts.
+              </p>
+              <div class="app-meta">
+                <span class="meta-chip">Android</span>
+                <span class="meta-chip">Productivity</span>
+              </div>
+            </div>
+            <div class="app-actions">
+              <a href="#contact">Request Early Access</a>
+            </div>
+          </article>
+
+          <article class="card app-card" data-category="upcoming">
+            <div>
+              <div class="app-card-top">
+                <h3>Developer &amp; Micro-SaaS Tools</h3>
+                <span class="status-tag status-soon">Roadmap</span>
+              </div>
+              <p>
+                Upcoming web utilities, diagnostic toolkits, and mobile companions engineered under PolarHen Labs for small teams and creators.
+              </p>
+              <div class="app-meta">
+                <span class="meta-chip">Web &amp; Mobile</span>
+                <span class="meta-chip">PolarHen Labs</span>
+              </div>
+            </div>
+            <div class="app-actions">
+              <a href="#contact">Stay Updated</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How PolarHen Builds Software</h2>
+            <p>Every PolarHen app shares strict engineering principles regardless of category.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Privacy by Design</h3>
+            <p>No unnecessary sign-ups or dark patterns. User progress stays local unless explicit cloud sync is requested, backed by transparent privacy disclosures and consent management.</p>
+          </div>
+          <div class="card">
+            <h3>Automated Verification</h3>
+            <p>Business logic, financial/coin ledgers, schema migrations, and core UI flows are protected by automated unit and widget tests prior to every Google Play release.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Get in Touch</h2>
+          <p style="color: var(--ink-muted);">
+            Have a question about <strong>QuizVerse</strong>, need Google Play purchase support, or want to collaborate on a software project?
+          </p>
+          <p style="margin: 18px 0;">
+            <strong>Email:</strong> <a href="mailto:support@polarhen.com">support@polarhen.com</a><br />
+            <strong>Domain:</strong> polarhen.com
+          </p>
+          <button id="copy-email-btn" class="btn btn-outline" type="button" data-email="support@polarhen.com">
+            Copy Support Email
+          </button>
+        </div>
+
+        <form id="contact-form" class="card form-grid">
+          <div class="field">
+            <label for="c-name">Your Name</label>
+            <input id="c-name" type="text" required placeholder="Alex Morgan" />
+          </div>
+          <div class="field">
+            <label for="c-email">Email Address</label>
+            <input id="c-email" type="email" required placeholder="alex@example.com" />
+          </div>
+          <div class="field">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic">
+              <option value="QuizVerse Support">QuizVerse Support</option>
+              <option value="App Partnership">App Partnership / Consulting</option>
+              <option value="Privacy Inquiry">Privacy or Legal Inquiry</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" rows="4" required placeholder="Tell us how we can help..."></textarea>
+          </div>
+          <div id="form-status" class="form-status hidden" role="status"></div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color: #FFFFFF;">PolarHen</strong> • <span>polarhen.com</span><br />
+        <small>© <span id="footer-year">2026</span> PolarHen. All rights reserved.</small>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Products</a>
+        <a href="quizverse/privacy/index.html">QuizVerse Privacy</a>
+        <a href="quizverse/terms/index.html">QuizVerse Terms</a>
+        <a href="mailto:support@polarhen.com">support@polarhen.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

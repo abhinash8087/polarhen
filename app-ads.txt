@@ -1,0 +1,2 @@
+# Replace pub-XXXXXXXXXXXXXXXX below with your real AdMob Publisher ID from AdMob Console -> App settings -> app-ads.txt
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
